@@ -5,6 +5,203 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>COMPANY REGISTRATION FORM</title>
 </head>
+<style>
+    :root {
+            /* Architectural Color Scheme */
+            --bg-card: #FFFFFF;        /* Pure structural white document */
+            --stone-dark: #1A1A1A;     /* Deep carbon/slate black */
+            --accent-gray: #8A7E80;    /* Muted warm gray accent */
+            --line-muted: #EADEE0;     /* Crisp soft pinkish structural guidelines */
+            --font-serif: 'Cinzel', Georgia, serif;
+            --font-sans: 'Lato', Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* Premium Classy Blush/Light Pink Gradient */
+            background: linear-gradient(135deg, #FFF0F2 0%, #F6E3E6 100%);
+            font-family: var(--font-sans);
+            color: var(--stone-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+            min-height: 100vh;
+            letter-spacing: 0.02em;
+        }
+
+        form {
+            background-color: var(--bg-card);
+            padding: 60px 50px;
+            width: 100%;
+            max-width: 650px;
+            border-radius: 0px; /* Sharp geometric blueprint corners */
+            /* Soft premium shadow tailored for the light background */
+            box-shadow: 0 30px 60px rgba(138, 126, 128, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        h1 {
+            font-family: var(--font-serif);
+            font-weight: 400;
+            color: var(--stone-dark);
+            font-size: 26px;
+            text-align: center;
+            margin-bottom: 40px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        fieldset {
+            border: none; /* Open gallery layout line splits */
+            border-top: 1px solid var(--stone-dark); 
+            padding: 30px 0 10px 0;
+            margin-bottom: 35px;
+        }
+
+        legend {
+            font-family: var(--font-serif);
+            font-size: 16px;
+            font-weight: 600;
+            padding-right: 20px;
+            color: var(--stone-dark);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        /* Architectural Minimal Inputs */
+        label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--stone-dark);
+            display: block;
+            margin-bottom: 8px;
+            margin-top: 20px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="url"],
+        input[type="date"],
+        select,
+        textarea {
+            font-family: var(--font-sans);
+            width: 100%;
+            padding: 12px 0; /* Clean bottom-underline look */
+            border: none;
+            border-bottom: 1px solid var(--line-muted);
+            border-radius: 0px;
+            font-size: 14px;
+            color: var(--stone-dark);
+            background-color: transparent;
+            transition: all 0.3s ease;
+            margin-bottom: 6px;
+        }
+
+        /* Dropdown Style customization */
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='10' height='10' viewBox='0 0 10 10'><path d='M0 3l5 5 5-5z' fill='%231A1A1A'/></svg>");
+            background-repeat: no-repeat;
+            background-position: right 5px center;
+        }
+
+        /* Focus States */
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-bottom-color: var(--stone-dark);
+        }
+
+        input::placeholder {
+            color: #C8BFC1;
+            font-weight: 300;
+        }
+
+        /* Checkbox & Radio layouts */
+        .inline-group {
+            display: flex;
+            align-items: center;
+            margin-top: 12px;
+            margin-bottom: 12px;
+        }
+
+        .inline-group input[type="radio"],
+        .inline-group input[type="checkbox"] {
+            margin-right: 12px;
+            width: 15px;
+            height: 15px;
+            accent-color: var(--stone-dark);
+            cursor: pointer;
+        }
+
+        .inline-group label {
+            display: inline;
+            margin: 0;
+            text-transform: none;
+            font-size: 14px;
+            font-weight: 400;
+            letter-spacing: normal;
+            color: var(--stone-dark);
+            cursor: pointer;
+        }
+
+        .section-title {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-top: 22px;
+            margin-bottom: 6px;
+            color: var(--accent-gray);
+        }
+
+        textarea {
+            resize: vertical;
+            margin-top: 20px;
+            border: 1px solid var(--line-muted);
+            padding: 10px;
+        }
+
+        /* High Contrast Premium Button */
+        input[type="submit"] {
+            font-family: var(--font-sans);
+            width: 100%;
+            padding: 18px;
+            background-color: var(--stone-dark);
+            color: var(--bg-card);
+            border: 1px solid var(--stone-dark);
+            border-radius: 0px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: var(--bg-card);
+            color: var(--stone-dark);
+        }
+
+        @media (max-width: 540px) {
+            body {
+                padding: 20px 10px;
+            }
+            form {
+                padding: 40px 25px;
+            }
+        }
+</style>
 <body>
 <h1>COMPANY REGISTRATION FORM</h1>
 <form action="submit_registration.php" method="post">
